@@ -7,16 +7,13 @@
 <a href="https://linkedin.com/in/kunal-raha-ai">
   <img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=00F5D4" alt="LinkedIn" />
 </a>
-<a href="https://omniprocure.online">
-  <img src="https://img.shields.io/badge/Website-0A0A0A?style=for-the-badge&logo=vercel&logoColor=00F5D4" alt="Website" />
-</a>
 <a href="mailto:kunal.raha.ai@gmail.com">
   <img src="https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=00F5D4" alt="Email" />
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&lines=Building+autonomous+agent+systems...;Shipping+low-latency+RAG+pipelines...;Founder+%40+OmniProcure;20+y%2Fo+AI%2FML+Engineer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&lines=Building+autonomous+agent+systems...;Shipping+low-latency+RAG+pipelines...;20+y%2Fo+AI%2FML+Engineer" alt="Typing SVG" />
 
 </div>
 
