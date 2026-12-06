@@ -33,7 +33,6 @@ currently: contributing to high-visibility open-source AI tooling
 ```
 
 - 🎓 Studying Artificial Intelligence & Machine Learning at SPPU
-- 🚀 Founder & Lead Architect at OmniProcure (TinyFish '26)
 - 🤝 Contributing to high-visibility open-source AI tooling
 - ⚡ Building custom microservices for complex lookup environments
 
