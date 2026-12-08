@@ -26,7 +26,6 @@
 Hey, I'm **Kunal Raha** — a 20-year-old AI/ML Engineer and founder. I like tearing into complex data problems and shipping production-grade autonomous systems, agentic infrastructure, and low-latency RAG pipelines.
 
 ```yaml
-role: Founder & Lead Architect @ OmniProcure (TinyFish '26)
 education: AI & Machine Learning @ SPPU
 focus: [autonomous agents, agentic infra, RAG pipelines, LLM systems]
 currently: contributing to high-visibility open-source AI tooling
