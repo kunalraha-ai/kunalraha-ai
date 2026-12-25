@@ -1,89 +1,35 @@
-<div align="center">
+# Kunal Raha
 
-<img width="1962" height="1743" alt="tomieascii" src="https://github.com/user-attachments/assets/a0b2630b-20e4-41de-aa54-755444d9d23f" />
+**AI/ML engineering student · Python & applied AI · Open-source contributor**
 
-<br/>
+[Portfolio](https://kunalraha.dev) · [LinkedIn](https://www.linkedin.com/in/kunal-raha-ai) · [Email](mailto:kunal.raha.ai@gmail.com)
 
-<a href="https://linkedin.com/in/kunal-raha-ai">
-  <img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=00F5D4" alt="LinkedIn" />
-</a>
-<a href="mailto:kunal.raha.ai@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=00F5D4" alt="Email" />
-</a>
+I build practical AI systems: retrieval pipelines, LLM-backed applications, and APIs that turn messy inputs into reliable results. I'm studying AI & Machine Learning in India and looking for AI engineering or backend engineering internships.
 
-<br/><br/>
+## Selected work
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&lines=Building+autonomous+agent+systems...;Shipping+low-latency+RAG+pipelines...;20+y%2Fo+AI%2FML+Engineer" alt="Typing SVG" />
+| Project | What I built |
+| :-- | :-- |
+| **[OmniProcure](https://github.com/kunalraha-ai/omniprocure)** · [Live demo](https://www.omniprocure.online/) | FastAPI sourcing service that parses free-form bills of materials with Claude, merges duplicate part numbers, and streams live distributor quotes for up to 100 distinct components. |
+| **[IntentGraph](https://github.com/kunalraha-ai/IntentGraph)** | Evidence-aware retrieval using hybrid search, intent relationships and a deterministic local retrieval mode. |
+| **[BriefReady](https://github.com/kunalraha-ai/BriefReady)** | Project scoping and verification tool that compares an uploaded source ZIP against a proposed scope and identifies missing evidence. |
+| **[GrowthSent](https://github.com/kunalraha-ai/GrowthSent)** · [Live app](https://www.growthsent.com/) | Open-source workspace for customer support and project communications, with a hosted widget. |
+| **[Context Memory Worker](https://github.com/kunalraha-ai/Context_memory_worker)** | Dockerized long-term memory service for agents, using Ollama and LanceDB. |
+| **[Semantic Search](https://github.com/kunalraha-ai/Optimized-Search-Engine-Reranker)** | Dockerized BGE-M3 search API: ranks 500 game-lore entries by cosine similarity and returns the five closest matches. |
 
-</div>
+## Open-source contributions
 
-<br/>
+| Contribution | Result |
+| :-- | :-- |
+| [DevTrack #5325](https://github.com/Priyanshu-byte-coder/devtrack/pull/5325) | **Merged** · Corrected weekly activity grouping and timezone-aware caching; verified 1,080 calendar windows across nine timezones. |
+| [OpenSRE #2635](https://github.com/Tracer-Cloud/opensre/pull/2635) | **Merged** · Improved mypy typing for external dependencies with a local stub and typed dependency requirement. |
+| [Proofline Python SDK #233](https://github.com/prooflinedev/sdk-python/pull/233) | **Submitted** · Preserved effective settings in partial configuration-validation errors across synchronous and asynchronous SDK clients. |
 
-<img align="right" width="220" src="https://i.pinimg.com/originals/e8/37/17/e83717df3b86558661642ca02b6ad0d5.gif" alt="Aesthetic GIF">
+[See all recent contributions →](https://github.com/pulls?q=is%3Apr+author%3Akunalraha-ai)
 
-### 👤 About Me
+## Technical focus
 
-Hey, I'm **Kunal Raha** — a 20-year-old AI/ML Engineer and founder. I like tearing into complex data problems and shipping production-grade autonomous systems, agentic infrastructure, and low-latency RAG pipelines.
-
-```yaml
-education: AI & Machine Learning @ SPPU
-focus: [autonomous agents, agentic infra, RAG pipelines, LLM systems]
-currently: contributing to high-visibility open-source AI tooling
-```
-
-- 🎓 Studying Artificial Intelligence & Machine Learning at SPPU
-- 🤝 Contributing to high-visibility open-source AI tooling
-- ⚡ Building custom microservices for complex lookup environments
-
-<br clear="right"/>
-
----
-
-### ⚙️ Tech Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0A0A0A?style=for-the-badge&logo=python&logoColor=00F5D4" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=for-the-badge&logo=typescript&logoColor=00F5D4" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Docker-0A0A0A?style=for-the-badge&logo=docker&logoColor=00F5D4" alt="Docker" />
-  <img src="https://img.shields.io/badge/Supabase-0A0A0A?style=for-the-badge&logo=supabase&logoColor=00F5D4" alt="Supabase" />
-  <img src="https://img.shields.io/badge/PyTorch-0A0A0A?style=for-the-badge&logo=pytorch&logoColor=00F5D4" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/LLMs-0A0A0A?style=for-the-badge&logo=openai&logoColor=00F5D4" alt="LLM / OpenAI" />
-</p>
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=kunalraha-ai&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0A0A0A&title_color=00F5D4&icon_color=00F5D4&text_color=c9d1d9" alt="GitHub Stats" height="165"/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=kunalraha-ai&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0A0A0A&title_color=00F5D4&text_color=c9d1d9" alt="Top Languages" height="165"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kunalraha-ai&theme=vision-friendly-dark&hide_border=true&background=0A0A0A&ring=00F5D4&fire=00F5D4&currStreakLabel=00F5D4" alt="GitHub Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kunalraha-ai&theme=react-dark&hide_border=true&bg_color=0A0A0A&color=00F5D4&line=00F5D4&point=ffffff" alt="Activity Graph" />
-
-</div>
-
----
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kunalraha-ai/kunalraha-ai/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kunalraha-ai/kunalraha-ai/output/snake.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/kunalraha-ai/kunalraha-ai/output/snake.svg" />
-</picture>
-
-</div>
-
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=kunalraha-ai&style=for-the-badge&color=0A0A0A&label=PROFILE+VIEWS" alt="Profile Views" />
-
-</div>
+- **Languages & APIs:** Python, TypeScript, FastAPI, Flask, REST
+- **Applied AI:** embeddings, semantic retrieval, RAG, LLM APIs, agent workflows
+- **Data & infrastructure:** PostgreSQL, SQLite, MongoDB, LanceDB, Docker, AWS, Cloudflare
+- **Engineering values:** reproducible demos, regression tests, clear documentation, and understanding the systems I ship.
