@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="145" viewBox="0 0 960 145" role="img" aria-labelledby="signal-title signal-desc">
+  <title id="signal-title">Signal flow — Query, Embed, Retrieve, Verify, Response</title>
+  <desc id="signal-desc">A fine mint-colored signal moving through five connected stages. The diagram is an illustrative AI retrieval workflow, not live telemetry.</desc>
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="57%" r="62%">
+      <stop offset="0" stop-color="#123833" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#0c1116" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#23423e"/>
+      <stop offset=".5" stop-color="#28756a"/>
+      <stop offset="1" stop-color="#23423e"/>
+    </linearGradient>
+    <linearGradient id="trail"><stop offset="0" stop-color="#00f5d4" stop-opacity="0"/><stop offset="1" stop-color="#00f5d4" stop-opacity=".75"/></linearGradient>
+    <radialGradient id="ring" cx="46%" cy="44%" r="65%"><stop offset="0" stop-color="#14332f"/><stop offset="1" stop-color="#10191e"/></radialGradient>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="16" height="16"><path d="M0 16V0H16" fill="none" stroke="#263236" stroke-width=".55" opacity=".27"/></pattern>
+  </defs>
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace;font-weight:600}
+    .label{font-size:12px;letter-spacing:1.25px;fill:#e7f0ef;text-anchor:middle}
+    .order{font-size:9px;letter-spacing:1.2px;fill:#73948e;text-anchor:middle}
+    .node{fill:url(#ring);stroke:#367065;stroke-width:1}
+    .glyph{fill:none;stroke:#00f5d4;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+    .pulse{opacity:.8;transform:translateX(28px)}
+    .orbit{transform-origin:900px 22px;opacity:.8}
+    @keyframes traverse{0%,100%{transform:translateX(0);opacity:0}8%{opacity:.9}87%{opacity:.9}94%{transform:translateX(712px);opacity:0}}
+    @keyframes rotateOrbit{to{transform:rotate(360deg)}}
+    @media (prefers-reduced-motion:no-preference){
+      .pulse{animation:traverse 6s ease-in-out infinite}
+      .orbit{animation:rotateOrbit 14s linear infinite}
+    }
+    @media (prefers-reduced-motion:reduce){.pulse,.orbit{animation:none!important}}
+  </style>
+  <rect width="959" height="144" x=".5" y=".5" rx="11" fill="#0c1116" stroke="#29363b"/>
+  <rect width="958" height="143" x="1" y="1" rx="10" fill="url(#grid)"/>
+  <rect width="958" height="143" x="1" y="1" rx="10" fill="url(#halo)"/>
+  <g opacity=".9">
+    <path d="M23 31v-8a7 7 0 0 1 7-7h9 M921 16h9a7 7 0 0 1 7 7v8 M23 114v8a7 7 0 0 0 7 7h9 M921 129h9a7 7 0 0 0 7-7v-8" fill="none" stroke="#35524d" stroke-width="1"/>
+  </g>
+  <text x="44" y="26" font-size="11" letter-spacing="2.3" fill="#00f5d4">SIGNAL FLOW</text>
+  <text x="212" y="26" font-size="10" letter-spacing="1.5" fill="#8ea6a2">FROM INPUT TO GROUNDED OUTPUT</text>
+  <g transform="translate(900 22)">
+    <circle r="8.5" fill="#0b1317" stroke="#367065"/>
+    <path d="M-2 -8 A8.5 8.5 0 0 1 8 2.5" fill="none" stroke="#00f5d4" stroke-width="1.4" stroke-linecap="round"/>
+    <circle r="4" fill="#00f5d4" opacity=".82"/>
+    <circle cx="2.6" cy="-1.4" r="4.2" fill="#0c1116"/>
+  </g>
+  <g class="orbit"><circle cx="900" cy="10" r="1.8" fill="#00f5d4"/></g>
+  <path d="M44 39H916" stroke="#2b3b3e" stroke-width="1"/>
+  <path d="M108 75H852" stroke="url(#rail)" stroke-width="1.5"/>
+  <g fill="none" stroke="#3e6961" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M198 71l5 4-5 4 M384 71l5 4-5 4 M570 71l5 4-5 4 M756 71l5 4-5 4"/>
+  </g>
+  <g class="pulse">
+    <path d="M108 75H152" fill="none" stroke="url(#trail)" stroke-width="3.1" stroke-linecap="round"/>
+    <circle cx="152" cy="75" r="5.8" fill="#00f5d4" opacity=".14"/>
+    <circle cx="152" cy="75" r="2.4" fill="#00f5d4"/>
+  </g>
+  <g transform="translate(108 75)">
+    <circle r="22" class="node"/><circle r="17" fill="none" stroke="#2a514a" stroke-width=".7"/>
+    <g class="glyph"><path d="M-9-6l6 6-6 6 M1 6h9"/></g>
+    <text class="label" y="39">QUERY</text><text class="order" y="53">01</text>
+  </g>
+  <g transform="translate(294 75)">
+    <circle r="22" class="node"/><circle r="17" fill="none" stroke="#2a514a" stroke-width=".7"/>
+    <g class="glyph"><circle cx="-6" cy="-6" r="2"/><circle cx="7" cy="-6" r="2"/><circle cx="0" cy="7" r="2"/><path d="M-5-4l4 9 M6-4L1 5 M-4-6H5" opacity=".72"/></g>
+    <text class="label" y="39">EMBED</text><text class="order" y="53">02</text>
+  </g>
+  <g transform="translate(480 75)">
+    <circle r="24" fill="#142b28" stroke="#00f5d4" stroke-width="1.1"/>
+    <circle r="19" fill="none" stroke="#347f72" stroke-width=".7" stroke-dasharray="2 4"/>
+    <g class="glyph"><path d="M-10-6L0-11l10 5L0-1z M-10 0l10 5 10-5 M-10 6l10 5 10-5"/></g>
+    <text class="label" y="39">RETRIEVE</text><text class="order" y="53">03</text>
+  </g>
+  <g transform="translate(666 75)">
+    <circle r="22" class="node"/><circle r="17" fill="none" stroke="#2a514a" stroke-width=".7"/>
+    <g class="glyph"><path d="M0-11L9-7v6c0 6-5 10-9 12-4-2-9-6-9-12v-6z M-4 0l3 3 6-7"/></g>
+    <text class="label" y="39">VERIFY</text><text class="order" y="53">04</text>
+  </g>
+  <g transform="translate(852 75)">
+    <circle r="22" class="node"/><circle r="17" fill="none" stroke="#2a514a" stroke-width=".7"/>
+    <g class="glyph"><path d="M-10-8h20v13H1l-6 5V5h-5z M-5-3h10 M-5 1h7"/></g>
+    <text class="label" y="39">RESPONSE</text><text class="order" y="53">05</text>
+  </g>
+</svg>
