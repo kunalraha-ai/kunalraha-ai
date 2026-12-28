@@ -1,10 +1,8 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/kunalraha-ai/kunalraha-ai/main/eclipse.png" />
-    <img width="100%" src="./eclipse.gif" alt="Kunal Raha — AI/ML systems and retrieval. A satellite traces an orbit around an engraved mint eclipse." />
-  </picture>
+https://github.com/user-attachments/assets/24fa1cdc-7d7b-4190-9e02-e7b37955258f
 
-  <br/><br/>
+<sub>♪ Kawaikute Gomen · Alya Sometimes Hides Her Feelings in Russian. Video and music credit to the original creators.</sub>
+
+<div align="center">
   <a href="https://kunalraha.dev"><img src="https://img.shields.io/badge/PORTFOLIO-0A0A0A?style=for-the-badge&logo=firefoxbrowser&logoColor=00F5D4" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/kunal-raha-ai"><img src="https://img.shields.io/badge/LINKEDIN-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=00F5D4" alt="LinkedIn" /></a>
   <a href="mailto:kunal.raha.ai@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0A0A0A?style=for-the-badge&logo=gmail&logoColor=00F5D4" alt="Email" /></a>
